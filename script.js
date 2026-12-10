@@ -2,9 +2,9 @@ const products = [
   {id:1,name:"Oud Wood",category:"woody",label:"Древесный",description:"Тёплый древесный аромат с нотами уда.",price:2890,image:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=80"},
   {id:2,name:"Rose Essence",category:"floral",label:"Цветочный",description:"Нежность розы и лёгкая сладость.",price:2490,image:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=700&q=80"},
   {id:3,name:"Ocean Mist",category:"fresh",label:"Свежий",description:"Свежий морской бриз и цитрусы.",price:2190,image:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=700&q=80"},
-  {id:4,name:"Golden Amber",category:"woody",label:"Древесный",description:"Глубокий аромат амбры и ванили.",price:3190,image:"https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=80"},
+  {id:4,name:"Golden Amber",category:"woody",label:"Древесный",description:"Глубокий аромат амбры и ванили.",price:3190,image:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=900&q=85"},
   {id:5,name:"Bloom",category:"floral",label:"Цветочный",description:"Цветочная композиция с мягким шлейфом.",price:2690,image:"https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=80"},
-  {id:6,name:"Pure Citrus",category:"fresh",label:"Свежий",description:"Яркие цитрусовые ноты для каждого дня.",price:1990,image:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=700&q=80"}
+  {id:6,name:"Pure Citrus",category:"fresh",label:"Свежий",description:"Яркие цитрусовые ноты для каждого дня.",price:1990,image:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=900&q=85"}
 ];
 
 let cart = [];
