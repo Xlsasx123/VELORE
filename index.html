@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VELORA — коллекция нишевой парфюмерии.">
+  <title>VELORA — Niche Perfume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">VELORA<span>.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#home">Главная</a><a href="#collection">Коллекция</a>
+      <a href="#about">О бренде</a><a href="#contact">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="cartToggle">Корзина <span id="cartCount">0</span></button>
+      <button class="menu-button" id="menuToggle" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">THE ART OF PERFUMERY</p>
+        <h1>Аромат — это<br><em>искусство</em> быть собой.</h1>
+        <p class="hero-description">Откройте мир нишевой парфюмерии, где каждый аромат рассказывает свою историю.</p>
+        <a href="#collection" class="primary-button">Открыть коллекцию ↗</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1200&q=85" alt="Нишевая парфюмерия">
+        <span class="image-label">DISCOVER YOUR SIGNATURE</span>
+      </div>
+      <div class="hero-number">01 / 04</div>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="eyebrow">OUR PHILOSOPHY</p>
+      <h2>Не просто аромат.<br><em>Ваша индивидуальность.</em></h2>
+      <p>VELORA объединяет эстетику, качество и искусство парфюмерии. Мы верим, что аромат способен передать настроение, подчеркнуть характер и сохранить воспоминания.</p>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>Наша коллекция</h2></div>
+        <p class="section-note">Выберите аромат, который расскажет вашу историю.</p>
+      </div>
+      <div class="catalog-controls">
+        <input type="search" id="searchInput" placeholder="Поиск аромата..." aria-label="Поиск аромата">
+        <select id="categoryFilter" aria-label="Фильтр по категории">
+          <option value="all">Все ароматы</option><option value="woody">Древесные</option>
+          <option value="floral">Цветочные</option><option value="fresh">Свежие</option>
+        </select>
+        <select id="sortFilter" aria-label="Сортировка">
+          <option value="default">По умолчанию</option><option value="low">Сначала дешевле</option>
+          <option value="high">Сначала дороже</option>
+        </select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="statement">
+      <p class="eyebrow">LESS, BUT BETTER</p>
+      <h2>Elegance is<br><em>an attitude.</em></h2>
+      <p>Настоящая роскошь не нуждается в лишних словах.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Оставайтесь<br><em>на связи.</em></h2>
+      <p>Есть вопросы? Напишите нам.</p>
+      <a href="mailto:hello@velora.com" class="primary-button">Написать нам ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">VELORA<span>.</span></a>
+    <p>© 2026 VELORA. Учебный проект.</p>
+    <a href="#home">Наверх ↑</a>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Корзина">
+    <div class="cart-header"><h2>Ваша корзина</h2><button id="cartClose" aria-label="Закрыть корзину">✕</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom">
+      <div class="cart-total"><span>Итого:</span><strong id="cartTotal">0 Kč</strong></div>
+      <button class="checkout-button" id="checkoutButton">Оформить заказ</button>
+      <p class="cart-hint">Демонстрационная корзина для школьного проекта.</p>
+    </div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
